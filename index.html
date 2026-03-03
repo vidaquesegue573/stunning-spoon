@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SATI | HUB</title>
+    <style>
+        body { background: #000; color: #fff; font-family: sans-serif; margin: 0; display: flex; align-items: center; justify-content: center; height: 100vh; }
+        #login { background: #0a0a0c; padding: 40px; border: 1px solid #1a1a1e; border-radius: 12px; text-align: center; width: 300px; }
+        input { width: 100%; padding: 12px; margin: 20px 0; background: #000; border: 1px solid #333; color: #00ff95; text-align: center; border-radius: 4px; font-size: 18px; }
+        button { width: 100%; padding: 15px; background: #00ff95; border: none; font-weight: bold; border-radius: 4px; cursor: pointer; color: #000; font-size: 16px; }
+        #painel { display: none; padding: 20px; text-align: center; width: 100%; }
+        .logo { background: #00ff95; color: #000; width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; font-weight: 900; margin-bottom: 10px; box-shadow: 0 0 15px #00ff95; }
+    </style>
+</head>
+<body>
+
+<div id="login">
+    <div class="logo">S</div>
+    <div style="letter-spacing: 2px; font-weight: bold; font-size: 14px;">SATI HUB</div>
+    <input type="tel" id="pass" placeholder="CHAVE (1234)">
+    <button id="btnEntrar" onclick="entrar()">ENTRAR</button>
+</div>
+
+<div id="painel">
+    <h1 style="color:#00ff95">SISTEMA LIBERADO</h1>
+    <p>Android Studio & Flutter Core Ativos.</p>
+    <button onclick="location.reload()" style="background:#333; color:#fff; width:auto; padding:10px 20px;">SAIR</button>
+</div>
+
+<script>
+    function entrar() {
+        var senha = document.getElementById('pass').value;
+        if(senha === '1234') {
+            document.getElementById('login').style.display = 'none';
+            document.getElementById('painel').style.display = 'block';
+        } else {
+            alert('CHAVE INCORRETA');
+        }
+    }
+</script>
+</body>
+</html>
